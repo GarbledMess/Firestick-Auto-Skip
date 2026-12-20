@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "_comment": "Labels are matched exactly (case-insensitive, whitespace-trimmed). Package names and non-English labels are unverified until confirmed with a capture from a real Fire TV.",
+  "defaults": {
+    "intro": {
+      "text": {
+        "en": ["Skip Intro", "Skip Opening", "Skip Title Sequence", "Skip Theme", "Skip Theme Song"],
+        "de": ["Intro überspringen"],
+        "fr": ["Passer l'intro", "Passer le générique d'ouverture"],
+        "es": ["Saltar intro", "Omitir intro"],
+        "it": ["Salta intro"]
+      }
+    },
+    "recap": {
+      "text": {
+        "en": ["Skip Recap", "Skip Previously On", "Skip Summary"],
+        "de": ["Rückblick überspringen", "Zusammenfassung überspringen"],
+        "fr": ["Passer le récapitulatif", "Passer le résumé"],
+        "es": ["Saltar resumen", "Omitir resumen"],
+        "it": ["Salta riassunto"]
+      }
+    },
+    "credits": {
+      "text": {
+        "en": ["Skip Credits", "Skip Outro", "Skip Ending", "Skip Closing Credits", "Skip End Credits"],
+        "de": ["Abspann überspringen"],
+        "fr": ["Passer le générique"],
+        "es": ["Saltar créditos", "Omitir créditos"],
+        "it": ["Salta titoli di coda"]
+      }
+    },
+    "next_episode": {
+      "text": {
+        "en": ["Next Episode", "Play Next Episode", "Watch Next Episode", "Play Next"],
+        "de": ["Nächste Folge", "Nächste Episode"],
+        "fr": ["Épisode suivant"],
+        "es": ["Siguiente episodio", "Próximo episodio"],
+        "it": ["Episodio successivo", "Prossimo episodio"]
+      }
+    },
+    "still_watching": {
+      "requireClickable": true,
+      "text": {
+        "en": ["Continue Watching", "Keep Watching", "I'm still watching", "Yes, I'm still watching", "Continue Playing"],
+        "de": ["Weiterschauen", "Weiter ansehen"],
+        "fr": ["Continuer à regarder"],
+        "es": ["Seguir viendo", "Continuar viendo"],
+        "it": ["Continua a guardare"]
+      }
+    },
+    "ad": {
+      "text": {
+        "en": ["Skip Ad", "Skip Ads", "Skip Advert", "Skip Adverts", "Skip Advertisement"],
+        "de": ["Werbung überspringen"],
+        "fr": ["Ignorer l'annonce", "Passer la publicité"],
+        "es": ["Saltar anuncio", "Omitir anuncio"],
+        "it": ["Salta annuncio"]
+      }
+    }
+  },
+  "apps": {
+    "com.amazon.firetv.youtube": {
+      "name": "YouTube (Fire TV)",
+      "skips": { "ad": { "text": { "*": ["Skip", "Skip ad", "Skip ads"] } } }
+    },
+    "com.google.android.youtube.tv": {
+      "name": "YouTube (Android TV)",
+      "skips": { "ad": { "text": { "*": ["Skip", "Skip ad", "Skip ads"] } } }
+    }
+  },
+  "adMarkers": [
+    "ad",
+    "ad \\d+ of \\d+.*",
+    "ad [·•:-] .*",
+    "ad \\d+:\\d+",
+    "adverts?",
+    "advertisement",
+    "sponsored",
+    "your (programme|show|video) will (resume|continue) (shortly|after .*)"
+  ],
+  "ignoredPackages": [
+    "io.github.garbledmess.autoskip",
+    "com.amazon.tv.launcher",
+    "com.amazon.tv.settings",
+    "com.amazon.tv.settings.v2",
+    "com.android.systemui",
+    "com.android.settings"
+  ]
+}
