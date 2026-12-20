@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Skip</string>
+    <string name="service_label">Auto Skip</string>
+    <string name="service_description">Presses Skip Intro, Skip Recap, Skip Credits, Next Episode and Skip Ad buttons for you in streaming apps. It reads button labels on screen only; nothing leaves your device.</string>
+</resources>

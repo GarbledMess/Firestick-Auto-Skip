@@ -1,0 +1,21 @@
+{
+  "packageName": "com.example.player",
+  "capturedAt": "synthetic - hand-written test fixture, not a real capture",
+  "root": {
+    "className": "android.widget.FrameLayout",
+    "children": [
+      { "className": "android.view.SurfaceView", "viewId": "com.example.player:id/video" },
+      {
+        "className": "android.widget.LinearLayout",
+        "viewId": "com.example.player:id/skip_container",
+        "isClickable": true,
+        "children": [
+          { "className": "android.widget.TextView", "text": "Skip Intro" }
+        ]
+      },
+      { "className": "android.widget.TextView", "text": "Continue Watching" },
+      { "className": "android.widget.Button", "text": "Next Episode", "isClickable": true, "isVisible": false },
+      { "className": "android.widget.TextView", "text": "Ad 1 of 2" }
+    ]
+  }
+}
